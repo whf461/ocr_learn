@@ -1,0 +1,19 @@
+# 核心Web框架
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+
+# MySQL数据库依赖
+pymysql>=1.1.0
+sqlalchemy>=2.0.23
+
+# 文件上传/处理
+python-multipart>=0.0.6
+
+# OCR核心（轻量化，仅基础识别）
+paddleocr>=2.7.0.3
+paddlepaddle>=2.5.2
+
+# 辅助工具（可选，按需保留）
+python-dotenv>=1.0.0  # 环境变量管理
+pillow>=10.1.0        # 图片处理
+requests>=2.31.0      # 网络请求（若有外部接口）
